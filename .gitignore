@@ -1,5 +1,2 @@
 .DS_Store
-./Books/.DS_Store
-./Learning_From_Scratch/.DS_Store
-./Learning_From_Scratch/Plots/.DS_Store
-./Learning_TensorFlow/.DS_Store
+./src/.DS_Store

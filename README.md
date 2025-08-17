@@ -1,5 +1,7 @@
 # Maze Solver for Micromouse
 
+Highly Efficient **Flood-Fill Algorithm** Based **Maze Solver** for a [`Simulator`](https://github.com/mackorone/mms.git).
+
 This project contains the source code for a maze-solving algorithm designed for a Micromouse competition. The algorithm is implemented in C++ and is structured to navigate a 16x16 maze, find the optimal path, and perform a high-speed run from the start to the goal.
 
 ## Table of Contents
@@ -84,6 +86,12 @@ The compiled executables will be created in the root directory of the project.
 This program is intended to be run within a Micromouse simulation environment that provides the necessary API implementation. The `main` function in `src/Main.cpp` contains the main loop that controls the mouse's behavior.
 
 The mouse starts in the `EXPLORATION_TO_GOAL` phase. Once the goal is found, it will (based on the commented-out code) switch to a series of speed run phases to return to the start and then race to the goal.
+
+**This is how you can use it:**
+
+- Clone/Download the Repository in your Local Device.
+- Download the Simulator from [`Github:mackorone/mms`](https://github.com/mackorone/mms.git) Github Repository based on your Operating System.
+- Then you can invoke the `C++` files from [`src/`](./src/) in the Simulator to Build and Run the Simulation.
 
 ## Algorithm
 
